@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --font-oswald: "Oswald", sans-serif;
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-inter: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --bg-obsidian: #050505;
+  --bg-richblack: #0a0a0a;
+  --bg-charcoal: #141414;
+  --gold-metallic: #c99a3b;
+  --gold-champagne: #e5c16d;
+  --gold-highlight: #f5d98a;
+  --text-white: #ffffff;
+  --text-muted: #a5a5a5;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #050505;
+  color: #ffffff;
+  -webkit-tap-highlight-color: rgba(201, 154, 59, 0.15);
+  overflow-x: clip;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+section[id] {
+  scroll-margin-top: 4.25rem;
+}
+
+@media (min-width: 640px) {
+  section[id] {
+    scroll-margin-top: 5.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: #050505;
+  color: #ffffff;
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: clip;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Luxury Metallic Gold Typography & Surface Utilities */
+.text-gold-gradient {
+  background: linear-gradient(
+    180deg,
+    #f5d98a 0%,
+    #e5c16d 42%,
+    #c99a3b 78%,
+    #92691b 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  padding-right: 0.1em;
+}
+
+.text-gold-shimmer {
+  background: linear-gradient(
+    110deg,
+    #b58428 0%,
+    #e5c16d 25%,
+    #f5d98a 50%,
+    #c99a3b 75%,
+    #9a6f1e 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-gold-luxury {
+  background: linear-gradient(
+    135deg,
+    #a87922 0%,
+    #c99a3b 28%,
+    #f5d98a 52%,
+    #e5c16d 76%,
+    #9b6e1c 100%
+  );
+}
+
+.border-gold-subtle {
+  border-color: rgba(201, 154, 59, 0.26);
+}
+
+.border-gold-strong {
+  border-color: rgba(229, 193, 109, 0.55);
+}
+
+.gold-divider-line {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(201, 154, 59, 0) 0%,
+    rgba(201, 154, 59, 0.45) 25%,
+    rgba(245, 217, 138, 0.85) 50%,
+    rgba(201, 154, 59, 0.45) 75%,
+    rgba(201, 154, 59, 0) 100%
+  );
+}
+
+/* Custom Scrollbar (Desktop only, zero horizontal bar/gap on mobile) */
+@media (min-width: 768px) {
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 0px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #050505;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #261e10;
+    border: 1px solid rgba(201, 154, 59, 0.35);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #c99a3b;
+  }
+}
+
