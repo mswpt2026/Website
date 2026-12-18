@@ -76,8 +76,8 @@ export default function Navbar({ onSelectCTA }: NavbarProps) {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled || mobileMenuOpen
-          ? "bg-obsidian/95 backdrop-blur-md border-b border-gold/25 py-2.5 sm:py-3.5 shadow-[0_10px_40px_rgba(0,0,0,0.85)]"
-          : "bg-gradient-to-b from-obsidian/95 via-obsidian/60 to-transparent py-3 sm:py-5 border-b border-white/5"
+          ? "bg-obsidian/95 backdrop-blur-md py-2.5 sm:py-3.5 shadow-[0_10px_40px_rgba(0,0,0,0.85)]"
+          : "bg-gradient-to-b from-obsidian/90 via-obsidian/45 to-transparent py-3 sm:py-5"
       }`}
     >
       <div className="max-w-[1440px] mx-auto px-3.5 sm:px-6 lg:px-8 2xl:px-12 flex items-center justify-between gap-3 sm:gap-4">
