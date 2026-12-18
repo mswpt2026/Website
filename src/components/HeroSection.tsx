@@ -26,7 +26,7 @@ export default function HeroSection({ settings }: HeroSectionProps) {
   const sub2 =
     settings?.heroSubtitle2 ||
     "Take control of your fitness journey with Walid.";
-  const heroImg = settings?.heroImage || "/images/hero-walid.jpg";
+  const heroImg = settings?.heroImage || "/images/walid-hero.jpg";
 
   return (
     <section
@@ -38,20 +38,20 @@ export default function HeroSection({ settings }: HeroSectionProps) {
         <img
           src={heroImg}
           alt="Coach Walid — Personal Training and Performance Coaching"
-          className="w-full h-full object-cover object-right scale-105 transition-transform duration-1000"
+          className="w-full h-full object-cover object-[75%_top] transition-transform duration-1000"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/80 xl:via-obsidian/70 to-obsidian/20" />
-        <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/65" />
+        <div className="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/55 xl:via-obsidian/40 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/40" />
       </div>
 
       {/* MOBILE / TABLET DEDICATED HERO PHOTOGRAPH BANNER (Flush behind header with zero gap) */}
-      <div className="lg:hidden relative w-full h-[350px] xs:h-[390px] sm:h-[470px] md:h-[530px] overflow-hidden shrink-0">
+      <div className="lg:hidden relative w-full h-[350px] xs:h-[390px] sm:h-[470px] md:h-[540px] overflow-hidden shrink-0">
         <img
           src={heroImg}
           alt="Coach Walid — Personal Training and Performance Coaching"
-          className="w-full h-full object-cover object-[76%_top]"
+          className="w-full h-full object-cover object-[69%_top]"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-obsidian/75 via-transparent to-obsidian" />
+        <div className="absolute inset-0 bg-gradient-to-b from-obsidian/65 via-transparent to-obsidian" />
       </div>
 
       {/* MAIN CONTENT CONTAINER */}
